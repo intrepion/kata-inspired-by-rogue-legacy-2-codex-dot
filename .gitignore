@@ -31,3 +31,4 @@ $RECYCLE.BIN/
 # Local dependencies and output
 node_modules/
 coverage/
+node_modules/

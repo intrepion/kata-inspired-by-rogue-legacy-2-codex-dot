@@ -23,3 +23,7 @@ This remains a small approximation, **not mechanical parity**. It has a nine-roo
 ## Tests
 
 Run `npm test` with Node.js. Tests cover hundreds of seeded castle graphs including accessibility with the boss sealed, save migration, heirs, upgrades, relic costs and health, trait rewards and collisions. No dependencies or build step are required. The MIT license applies to this project's original code and artwork; see [LICENSE](LICENSE).
+
+## TypeScript source
+
+Use `npm ci`, `npm run typecheck`, and `npm run build`. Commit the authored files in `game/` alongside their emitted JavaScript because the static site serves the JS directly.
