@@ -14,3 +14,9 @@ jobs:
       - run: git diff --exit-code -- game/core.js game/main.js
       - run: npm test
       - run: node scripts/verify-arcade.mjs
+      - name: Install locked coverage tools
+        if: github.event_name == 'pull_request'
+        run: npm ci --prefix .github/coverage --ignore-scripts
+      - name: Report authored coverage
+        if: github.event_name == 'pull_request'
+        run: npm --prefix .github/coverage run report
